@@ -1,0 +1,266 @@
+2026-04-28 10:58:46 - INFO - ✅ Sistema de logs iniciado. Archivo: C:\Users\inn-qa\Desktop\panda\bait_frontend\tmp\logs\log_2026-04-28_10-58-46.log
+2026-04-28 10:58:46 - INFO - Iniciando ejecución principal
+2026-04-28 10:58:46 - INFO - Iniciando Playwright y lanzando el navegador
+2026-04-28 10:59:02 - INFO - Navegando a la URL: https://baitqa.ordenaris.com/
+2026-04-28 10:59:49 - INFO - Navegación completada exitosamente
+2026-04-28 10:59:50 - INFO - Botón de cookies clicado y cerrado
+2026-04-28 10:59:50 - INFO - Haciendo scroll hacia abajo (Intento 1)
+2026-04-28 10:59:52 - INFO - Haciendo scroll hacia abajo (Intento 2)
+2026-04-28 10:59:54 - INFO - Haciendo scroll hacia abajo (Intento 3)
+2026-04-28 10:59:56 - INFO - Haciendo scroll hacia abajo (Intento 4)
+2026-04-28 10:59:58 - INFO - Haciendo scroll hacia abajo (Intento 5)
+2026-04-28 11:00:00 - INFO - Haciendo scroll hacia abajo (Intento 6)
+2026-04-28 11:00:02 - INFO - Haciendo scroll hacia abajo (Intento 7)
+2026-04-28 11:00:04 - INFO - Haciendo scroll hacia abajo (Intento 8)
+2026-04-28 11:00:06 - INFO - Haciendo scroll hacia abajo (Intento 9)
+2026-04-28 11:00:08 - INFO - Haciendo scroll hacia abajo (Intento 10)
+2026-04-28 11:00:10 - WARNING - No se logró visualizar el footer después del scroll
+2026-04-28 11:00:12 - INFO - Se hace una recarga de Conekta con el paquete de $50.00
+2026-04-28 11:00:13 - INFO - Se hace la recarga de 50
+2026-04-28 11:00:48 - ERROR - Error en la recarga Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("textbox", name="Teléfono (10 Dígitos)")
+
+2026-04-28 11:00:48 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:01:21 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:01:21 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:01:21 - INFO - Es el paquete correcto
+2026-04-28 11:01:51 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$50.00").nth(1)
+
+2026-04-28 11:01:51 - INFO - Se hace una recarga de Conekta con el paquete de $60.00
+2026-04-28 11:02:23 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:02:23 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:02:56 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:02:56 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:03:26 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$60*")
+
+2026-04-28 11:03:26 - INFO - Se hace una recarga de Conekta con el paquete de $65.00
+2026-04-28 11:03:57 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:03:57 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:04:30 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:04:30 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:05:00 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$65*")
+
+2026-04-28 11:05:00 - INFO - Se hace una recarga de Conekta con el paquete de $100.00
+2026-04-28 11:05:31 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:05:31 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:06:04 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:06:04 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:06:34 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$100*")
+
+2026-04-28 11:06:34 - INFO - Se hace una recarga de Conekta con el paquete de $120.00
+2026-04-28 11:07:05 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:07:05 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:07:38 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:07:39 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:08:09 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$120*")
+
+2026-04-28 11:08:09 - INFO - Se hace una recarga de Conekta con el paquete de $125.00
+2026-04-28 11:08:40 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:08:40 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:09:13 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:09:13 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:09:43 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("$125*")
+
+2026-04-28 11:09:43 - INFO - Se hace una recarga de Conekta con el paquete de $130.00
+2026-04-28 11:10:14 - ERROR - Error en la recarga Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Recargas")
+    - locator resolved to <a href="/recargas" class="opciones-menu" _ngcontent-ng-c4020252812="">Recargas</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="modal-header">…</div> from <div class="overflow-x-hidden" _ngcontent-ng-c2543114514="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-04-28 11:10:14 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:10:47 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("iframe[name^=\"__zoid__conekta\"]") to be visible
+
+2026-04-28 11:10:47 - INFO - Iniciando el proceso de pago Conekta
+2026-04-28 11:11:15 - ERROR - Error al intentar pago Conekta: Locator.inner_text: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_text("$130*")
+
+2026-04-28 11:11:15 - INFO - Se hace una recarga de Conekta con el paquete de $135.00
+2026-04-28 11:11:15 - ERROR - Error en la recarga Locator.click: Target page, context or browser has been closed
+2026-04-28 11:11:15 - INFO - Iniciando llenado de formulario con Conekta
+2026-04-28 11:11:15 - ERROR - Error al intentar llenar los datos en Conekta: Page.wait_for_timeout: Target page, context or browser has been closed

@@ -1,0 +1,12 @@
+2026-04-28 16:52:26 - INFO - ✅ Sistema de logs iniciado. Archivo: C:\Users\inn-qa\Desktop\panda\bait_frontend\tmp\logs\log_2026-04-28_16-52-26.log
+2026-04-28 16:52:26 - INFO - Iniciando ejecución principal
+2026-04-28 16:52:26 - INFO - Iniciando Playwright y lanzando el navegador
+2026-04-28 16:52:28 - INFO - Navegando a la URL: https://baitqa.ordenaris.com/
+2026-04-28 16:52:46 - INFO - Navegación completada exitosamente
+2026-04-28 16:52:47 - INFO - Botón de cookies clicado y cerrado
+2026-04-28 16:52:48 - INFO - Footer encontrado y centrado en la vista
+2026-04-28 16:52:51 - INFO - Se hace la recarga de 125
+2026-04-28 16:52:55 - INFO - Se ingresa el numero 1234567890
+2026-04-28 16:52:56 - INFO - Esperando alerta de recarga...
+2026-04-28 16:52:57 - INFO - Alerta de recarga visible, aceptando...
+2026-04-28 16:52:58 - INFO - Cerrando la modal de recarga...
